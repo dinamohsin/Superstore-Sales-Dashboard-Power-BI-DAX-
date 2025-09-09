@@ -1,6 +1,7 @@
 # **Superstore Sales Dashboard (Power BI & DAX)**
 
 This project analyzes **Superstore sales performance** using **Power BI** and **DAX**. The dataset includes transactional data such as sales, profit, customers, and product categories, enabling deep insights into business performance.
+<img width="958" height="527" alt="image" src="https://github.com/user-attachments/assets/f1cbc722-a91c-4611-92e8-1c2f7dbed7db" />
 
 ---
 
@@ -112,6 +113,8 @@ DIVIDE(
 * **Table:** Detailed breakdown of categories and sub-categories with sales values.
 
 * **Map:** Top 10 Cities by Sales
+<img width="958" height="540" alt="image" src="https://github.com/user-attachments/assets/2813332c-4116-419c-82cb-e3359db41d29" />
+
 
 ---
 
